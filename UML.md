@@ -1,0 +1,3 @@
+- Models: https://www.lucidchart.com/invitations/accept/a8ff8971-d4ea-455e-a7b1-1aa577e5b1ff
+- Global Services: https://www.lucidchart.com/invitations/accept/a8ff8971-d4ea-455e-a7b1-1aa577e5b1ff
+- Business Logic Components: https://www.lucidchart.com/invitations/accept/e56fb020-167d-493e-8bc4-10e53ffa3fb4
